@@ -16,9 +16,26 @@ Built with Kotlin, Jetpack Compose for TV, and Media3 ExoPlayer — engineered f
 [![Media3](https://img.shields.io/badge/Media3%20ExoPlayer-1.4.1-38BDF8)](https://developer.android.com/media/media3)
 [![Compose BOM](https://img.shields.io/badge/Jetpack%20Compose-2024.06.00-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 
-[Download APK](downloads/DVR-Viewer.apk) • [Screenshots](#-screenshots) • [Features](#-features) • [How It Works](#-how-it-works) • [Remote Controls](#-remote-control--d-pad-navigation) • [Build & Sideload](#-build-test--sideload-instructions) • [Troubleshooting](#-troubleshooting)
+[Download App](#-download-app) • [Screenshots](#-screenshots) • [Features](#-features) • [How It Works](#-how-it-works) • [Remote Controls](#-remote-control--d-pad-navigation) • [Build & Sideload](#-build-test--sideload-instructions) • [Troubleshooting](#-troubleshooting)
 
 </div>
+
+---
+
+## 📥 Download App
+
+Pre-built APK ready to sideload onto **Android TV** and **Amazon Fire TV** (Android 8.0 / API 26+):
+
+* **Direct Download:** [DVR-Viewer.apk](https://github.com/jk12873/dvr-viewer/raw/main/downloads/DVR-Viewer.apk) *(20 MB — stored in [`downloads/DVR-Viewer.apk`](downloads/DVR-Viewer.apk))*
+
+### Quick Sideload
+1. Enable **ADB Debugging** (and **Apps from Unknown Sources**) in your TV's Developer Options.
+2. Install from your computer over ADB:
+   ```bash
+   adb connect <TV_IP>:5555
+   adb install -r DVR-Viewer.apk
+   ```
+   *(Or open the direct download link above inside the **Downloader** app on Fire TV / Android TV.)*
 
 ---
 
