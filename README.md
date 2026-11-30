@@ -1,10 +1,14 @@
 <div align="center">
 
+<img src="docs/screenshots/app-banner.png" alt="DVR Viewer Banner" width="100%" />
+
 # 📺 DVR Viewer
 
 **A native Android TV / Fire TV RTSP camera viewer for CP Plus & Dahua DVRs/NVRs**
 
 Built with Kotlin, Jetpack Compose for TV, and Media3 ExoPlayer — engineered for low-RAM TV sticks (~0.9 GB RAM), full D-pad remote control navigation, low-latency streaming, and Keystore-encrypted local credentials.
+
+[![Download APK](https://img.shields.io/badge/Download-DVR--Viewer.apk-22C55E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jk12873/dvr-viewer/raw/main/downloads/DVR-Viewer.apk)
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Android TV](https://img.shields.io/badge/Platform-Android%20TV%20%2F%20Fire%20TV-3DDC84?logo=android&logoColor=white)](https://developer.android.com/tv)
@@ -12,11 +16,7 @@ Built with Kotlin, Jetpack Compose for TV, and Media3 ExoPlayer — engineered f
 [![Media3](https://img.shields.io/badge/Media3%20ExoPlayer-1.4.1-38BDF8)](https://developer.android.com/media/media3)
 [![Compose BOM](https://img.shields.io/badge/Jetpack%20Compose-2024.06.00-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 
-[Screenshots](#-screenshots) • [Features](#-features) • [How It Works](#-how-it-works) • [Remote Controls](#-remote-control--d-pad-navigation) • [Build & Sideload](#-build-test--sideload-instructions) • [Troubleshooting](#-troubleshooting)
-
-<br/>
-
-<img src="docs/screenshots/home-grid.png" alt="DVR Viewer 2x2 Home Grid on Android TV" width="90%" />
+[Download APK](downloads/DVR-Viewer.apk) • [Screenshots](#-screenshots) • [Features](#-features) • [How It Works](#-how-it-works) • [Remote Controls](#-remote-control--d-pad-navigation) • [Build & Sideload](#-build-test--sideload-instructions) • [Troubleshooting](#-troubleshooting)
 
 </div>
 
